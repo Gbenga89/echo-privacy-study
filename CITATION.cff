@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "Echo Privacy Study: Raspberry Pi access-point capture and analysis of Amazon Echo network traffic"
+authors:
+  - family-names: Omosekeji
+    given-names: Gbenga
+type: software
+license: MIT
+repository-code: https://github.com/Gbenga89/echo-privacy-study
+keywords:
+  - IoT privacy
+  - Amazon Echo
+  - network traffic analysis
+  - Raspberry Pi
+  - academic research
+abstract: >
+  A reproducible toolkit for setting up a Raspberry Pi as a Wi-Fi access point,
+  capturing Amazon Echo network traffic with tshark, and analysing destinations,
+  volume, and timing with Python.
+version: 1.0.0
+date-released: "2026-08-04"

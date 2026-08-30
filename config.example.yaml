@@ -1,0 +1,36 @@
+## ============================================================================
+## Echo Privacy Study — Example configuration
+## ----------------------------------------------------------------------------
+## Copy this file before first use:
+##   cp config.example.yaml config.yaml
+## Then edit config.yaml for your Raspberry Pi. Do not commit config.yaml.
+## ============================================================================
+
+## Interfaces
+## - wlan_iface: Pi Wi-Fi interface used for the AP (often wlan0, or ap0 if using a virtual AP)
+## - uplink_iface: interface providing internet (eth0 if wired)
+wlan_iface: ap0
+uplink_iface: eth0
+
+## Access Point credentials (what Alexa/clients will join)
+ap_ssid: EchoTestNetwork
+ap_pass: CHANGE_ME_TO_A_STRONG_PASSPHRASE
+
+## AP addressing (subnet served by dnsmasq)
+ap_subnet_cidr: 192.168.4.0/24
+ap_dhcp_range_start: 192.168.4.10
+ap_dhcp_range_end: 192.168.4.50
+ap_gateway: 192.168.4.1
+
+## Packet capture settings
+capture_dir: /tmp
+capture_rotate_mb: 200
+
+## Optional: pin the Echo device for filtering
+## Leave blank to auto-detect the top talker during analysis
+echo_ip: ""
+echo_mac: ""
+
+## Dashboard (analyze.py --serve)
+dashboard_host: 0.0.0.0
+dashboard_port: 8050

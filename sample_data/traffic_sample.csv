@@ -1,0 +1,9 @@
+timestamp,src_ip,dst_ip,src_mac,dst_mac,proto,length,dst_host,dst_root
+2025-10-01 16:00:00.000000,192.168.4.20,108.156.14.87,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,TCP,1454,example.cloudfront.net,cloudfront.net
+2025-10-01 16:00:00.050000,108.156.14.87,192.168.4.20,aa:bb:cc:dd:ee:02,aa:bb:cc:dd:ee:01,TCP,64,,
+2025-10-01 16:02:10.000000,192.168.4.20,52.94.236.0,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,TCP,512,example.amazonaws.com,amazonaws.com
+2025-10-01 16:05:00.000000,192.168.4.20,1.1.1.1,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,UDP,78,,
+2025-10-01 16:10:00.000000,192.168.4.20,52.94.236.0,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,TCP,1024,example.amazonaws.com,amazonaws.com
+2025-10-01 16:15:00.000000,192.168.4.20,52.94.236.0,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,TCP,256,example.amazonaws.com,amazonaws.com
+2025-10-01 16:20:00.000000,192.168.4.20,108.156.14.87,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,TCP,800,example.cloudfront.net,cloudfront.net
+2025-10-01 16:25:00.000000,192.168.4.20,52.94.236.0,aa:bb:cc:dd:ee:01,aa:bb:cc:dd:ee:02,TCP,2048,example.amazonaws.com,amazonaws.com

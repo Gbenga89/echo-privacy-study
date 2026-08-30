@@ -1,0 +1,27 @@
+# Local Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Secrets and local config
+config.yaml
+
+# Raw captures (can contain DNS, TLS metadata, timing)
+*.pcap
+*.pcapng
+
+# Local experiment outputs (may include device identifiers)
+annotations.csv
+echo_*.csv
+*_demo.csv
+latest_echo_data.csv
+echo_traffic_simple.png
+echo_traffic_plot.png
+
+# Keep anonymized samples
+!sample_data/

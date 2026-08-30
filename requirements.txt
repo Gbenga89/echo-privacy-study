@@ -1,0 +1,14 @@
+# Echo Privacy Study — Python dependencies
+#
+# Notes:
+# - Prefer installing heavy science libs (pandas/matplotlib) via apt on Raspberry Pi for speed:
+#     sudo apt-get install -y python3-pandas python3-matplotlib
+# - If using a virtualenv, pip install all below. Keep versions pinned for reproducibility.
+
+Flask==3.0.3         # Web dashboard
+pyshark==0.6         # PCAP parsing (requires tshark installed system-wide)
+pandas==2.2.2        # DataFrames for analysis
+matplotlib==3.9.0    # Plotting time series
+dnspython==2.6.1     # DNS utilities (if needed later)
+tldextract==5.1.2    # Extract registrable root from hostnames
+pyyaml==6.0.2        # Read YAML config
