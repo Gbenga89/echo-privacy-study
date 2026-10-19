@@ -8,7 +8,11 @@ The Pi broadcasts a lab SSID, NATs the Echo to the internet, records packets wit
 
 ## Research snapshot
 
-In a ~64-minute lab session, most bytes went to **amazonaws.com** (~96.5%), with smaller CloudFront and DNS traffic, plus idle heartbeats and spikes around voice use. Details: [docs/RESULTS.md](docs/RESULTS.md).
+In the October 2025 lab export (~151 KB, 136 packets), almost all bytes were **CloudFront CDN** payloads inbound to the Echo, with a small AWS EC2 share and a short traffic burst at the start of the capture. Details and charts: [docs/RESULTS.md](docs/RESULTS.md).
+
+![Echo traffic over time](docs/figures/traffic_over_time.png)
+
+![Traffic by remote service](docs/figures/destination_share.png)
 
 ## Documentation
 
@@ -18,7 +22,8 @@ In a ~64-minute lab session, most bytes went to **amazonaws.com** (~96.5%), with
 | [docs/METHODOLOGY.md](docs/METHODOLOGY.md) | Experimental design and limits |
 | [docs/HARDWARE.md](docs/HARDWARE.md) | Pi, Echo, OS, network layout |
 | [docs/ETHICS.md](docs/ETHICS.md) | Consent, legal, data handling |
-| [docs/RESULTS.md](docs/RESULTS.md) | Sample quantitative findings |
+| [docs/RESULTS.md](docs/RESULTS.md) | Sample quantitative findings and charts |
+| [docs/figures/](docs/figures/) | Result screenshots (time series, destinations, architecture) |
 | [RESEARCH_FINDINGS.md](RESEARCH_FINDINGS.md) | Full thesis findings write-up |
 | [PRESENTATION_GUIDE.md](PRESENTATION_GUIDE.md) | Defence talk structure |
 
@@ -124,6 +129,7 @@ Copy [`config.example.yaml`](config.example.yaml) to `config.yaml` (gitignored).
 | `monitor_connection.sh` | AP, stations, routes |
 | `analyze_latest.sh` | Analyse newest `/tmp/echo_capture*.pcap` |
 | `demo_script.sh` | Interactive defence demo |
+| `scripts/generate_result_figures.py` | Rebuild `docs/figures/*.png` from a local CSV |
 
 ## Troubleshooting
 

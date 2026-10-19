@@ -23,5 +23,7 @@ latest_echo_data.csv
 echo_traffic_simple.png
 echo_traffic_plot.png
 
-# Keep anonymized samples
+# Keep anonymized samples and published figures
 !sample_data/
+!docs/figures/
+!docs/figures/*.png
