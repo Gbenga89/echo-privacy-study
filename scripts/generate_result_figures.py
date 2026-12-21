@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build anonymized result figures for the thesis repository.
+"""Optional local plots from a short capture CSV.
 
-Reads a local capture CSV (default: echo_traffic.csv) and writes PNGs under
-docs/figures/. Device MACs and raw IPs are not drawn on the charts.
+These redraws do not match the thesis figures. The published charts are the
+original PNGs in docs/figures/thesis/. Do not commit output from this script
+in place of those files.
 """
 from __future__ import print_function
 

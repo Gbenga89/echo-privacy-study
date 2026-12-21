@@ -30,6 +30,8 @@ Echo device  <--- WPA2 Wi-Fi --->  Raspberry Pi AP  <--- Ethernet NAT --->  Inte
 3. `tshark` writes rotating pcaps (default 200 MB).
 4. `analyze.py` loads config, finds the latest pcap (or `--pcap`), and emits summaries.
 
+Thesis architecture chart: [figures/thesis/system_architecture_flowchart.png](figures/thesis/system_architecture_flowchart.png).
+
 ## Related files
 
 - [`setup_ap.sh`](../setup_ap.sh) — one-time AP + NAT setup

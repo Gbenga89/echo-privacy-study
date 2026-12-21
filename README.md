@@ -8,11 +8,11 @@ The Pi broadcasts a lab SSID, NATs the Echo to the internet, records packets wit
 
 ## Research snapshot
 
-In the October 2025 lab export (~151 KB, 136 packets), almost all bytes were **CloudFront CDN** payloads inbound to the Echo, with a small AWS EC2 share and a short traffic burst at the start of the capture. Details and charts: [docs/RESULTS.md](docs/RESULTS.md).
+In the thesis measurements, idle Echo traffic was about **151 KB/hour** and active traffic about **2,300 KB/hour**. **96.5%** of classified traffic went to Amazon services and **0.7%** to third parties. TCP carried about **99.8%** of bytes. Charts: [docs/RESULTS.md](docs/RESULTS.md).
 
-![Echo traffic over time](docs/figures/traffic_over_time.png)
+![Idle and active volume compared with other studies](docs/figures/thesis/chapter6_traffic_volume_comparison.png)
 
-![Traffic by remote service](docs/figures/destination_share.png)
+![Amazon and third-party share](docs/figures/thesis/chapter6_destination_analysis.png)
 
 ## Documentation
 
@@ -22,8 +22,8 @@ In the October 2025 lab export (~151 KB, 136 packets), almost all bytes were **C
 | [docs/METHODOLOGY.md](docs/METHODOLOGY.md) | Experimental design and limits |
 | [docs/HARDWARE.md](docs/HARDWARE.md) | Pi, Echo, OS, network layout |
 | [docs/ETHICS.md](docs/ETHICS.md) | Consent, legal, data handling |
-| [docs/RESULTS.md](docs/RESULTS.md) | Sample quantitative findings and charts |
-| [docs/figures/](docs/figures/) | Result screenshots (time series, destinations, architecture) |
+| [docs/RESULTS.md](docs/RESULTS.md) | Thesis findings and charts |
+| [docs/figures/thesis/](docs/figures/thesis/) | Thesis result figures (volume, destinations, privacy, method) |
 | [RESEARCH_FINDINGS.md](RESEARCH_FINDINGS.md) | Full thesis findings write-up |
 | [PRESENTATION_GUIDE.md](PRESENTATION_GUIDE.md) | Defence talk structure |
 
